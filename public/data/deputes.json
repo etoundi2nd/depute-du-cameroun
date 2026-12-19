@@ -2118,8 +2118,8 @@
   "partyName": "Rassemblement démocratique du peuple camerounais",
   "region": "Centre",
   "circonscription": "Mfoundi",
-  "origin": null,
-  "originConfidence": null,
+  "origin": "Nord-Ouest",
+  "originConfidence": "manual",
   "note": null,
   "photo": "photos/yeba-judith-sama-epse-mouokuio.webp"
  },

@@ -20,7 +20,7 @@
  "ngantcha-louis-henri": {"origin": "Ouest", "originConfidence": "high"},
  "sime-pierre": {"origin": "Ouest", "originConfidence": "low"},
  "mbapte-jean-baptiste": {"origin": "Ouest", "originConfidence": "low"},
- "yeba-judith-sama-epse-mouokuio": {"origin": null},
+ "yeba-judith-sama-epse-mouokuio": {"origin": "Nord-Ouest", "originConfidence": "manual"},
 
  "dooh-collins-albert-kouoh": {"originConfidence": "high"},
  "elise-ndongo-moutome-epse-pokossy-ndoumbe": {"originConfidence": "high"},
