@@ -1,0 +1,1442 @@
+[
+ {
+  "slug": "abba-alim",
+  "name": "ABBA ALIM",
+  "party": "Union Nationale pour la Démocratie et le Progrès",
+  "circonscription": "Vina",
+  "region": "Adamaoua",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ABBA-ALIM-1-360x480.webp"
+ },
+ {
+  "slug": "abe-michael-ndra",
+  "name": "ABE Michael NDRA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Donga-Mantung Ouest",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ABE-Michael-NDRA-1-360x480.webp"
+ },
+ {
+  "slug": "abiassou-ernest",
+  "name": "ABIASSOU Ernest",
+  "party": "Front pour le Salut National du Cameroun",
+  "circonscription": null,
+  "region": null,
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ABIASSOU-1-360x480.webp"
+ },
+ {
+  "slug": "abomo-fama-marguerite",
+  "name": "ABOMO FAMA Marguerite",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Haute Sanaga",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ABOMO-FAMA-MARGUERITE-Aline-1-360x480.webp"
+ },
+ {
+  "slug": "adama-epse-djibrine",
+  "name": "ADAMA épse DJIBRINE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo Sava",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ADAMA-epse-DJIBRINE-1-360x480.webp"
+ },
+ {
+  "slug": "adamu-edward-lambe",
+  "name": "ADAMU Edward LAMBE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Donga-Mantung Est",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ADAMU-Edward-LAMBE-1-360x480.webp"
+ },
+ {
+  "slug": "agbwah-ntiba-eric",
+  "name": "AGBWAH NTIBA Eric",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Haut Nyong",
+  "region": "Est",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/AGBAH-NTIBA-Eric-1-360x480.webp"
+ },
+ {
+  "slug": "agho-oliver-bamenju",
+  "name": "AGHO Oliver BAMENJU",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mezam Nord",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/AGHO-Oliver-BAMENJU-1-360x480.webp"
+ },
+ {
+  "slug": "ahmadou-mohamadou",
+  "name": "AHMADOU MOHAMADOU",
+  "party": "Front pour le Salut National du Cameroun",
+  "circonscription": null,
+  "region": null,
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/mouhamadou-bad-1-360x480.webp"
+ },
+ {
+  "slug": "aka-martin-tyoga",
+  "name": "AKA Martin TYOGA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Manyu",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/AKA-Martin-TYOGA-1-360x480.webp"
+ },
+ {
+  "slug": "ali-adjit",
+  "name": "ALI ADJIT",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Logone et Chari",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ALI-ADJIT-1-360x480.webp"
+ },
+ {
+  "slug": "ali-mamouda",
+  "name": "ALI MAMOUDA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Bénoué Ouest",
+  "region": "Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ALI-MAMOUDA-1-360x480.webp"
+ },
+ {
+  "slug": "ali-salihou",
+  "name": "ALI SALIHOU",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Djerem",
+  "region": "Adamaoua",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ALI-SALIHOU-1-360x480.webp"
+ },
+ {
+  "slug": "aliyoum-fadil",
+  "name": "ALIYOUM FADIL",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Bénoué Est",
+  "region": "Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ALIYOUM-FADIL-1-360x480.webp"
+ },
+ {
+  "slug": "aminatou-abbo",
+  "name": "AMINATOU ABBO",
+  "party": "Union Nationale pour la Démocratie et le Progrès",
+  "circonscription": "Vina",
+  "region": "Adamaoua",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/AMINATOU-ABBO-1-360x480.webp"
+ },
+ {
+  "slug": "anyeret-charles",
+  "name": "ANYERET CHARLES",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Momo Est",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ANYERET-CHARLES-1-360x480.webp"
+ },
+ {
+  "slug": "atangana-aligaui-cline-cathrine-epse-mendoua",
+  "name": "ATANGANA ALIGAUI Cline Cathrine épse MENDOUA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mvila",
+  "region": "Sud",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ATANGANA-ALIGAUI-Cline-Cathrine-pse-MENDOUA-1-360x480.webp"
+ },
+ {
+  "slug": "atehwung-fuju-bernard",
+  "name": "ATEHWUNG FUJU Bernard",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Lebialem",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ATEHWUNG-FUJU-Bernard-1-360x480.webp"
+ },
+ {
+  "slug": "awutah-philip-atubah",
+  "name": "AWUTAH Philip ATUBAH",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Momo Ouest",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/AWUTAH-Philip-ATUBAH-1-360x480.webp"
+ },
+ {
+  "slug": "banmi-emmanuel-dingha",
+  "name": "BANMI Emmanuel DINGHA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Ngo-Ketunjia Sud",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/BANMI-Emmanuel-DINGHA-1-360x480.webp"
+ },
+ {
+  "slug": "baoro-theophile",
+  "name": "BAORO Théophile",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mbéré",
+  "region": "Adamaoua",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/BAORO-Theophile-1-360x480.webp"
+ },
+ {
+  "slug": "bara-julien",
+  "name": "BARA Julien",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Danay Nord",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/BARA-Julien-1-360x480.webp"
+ },
+ {
+  "slug": "bello-limane",
+  "name": "BELLO LIMANE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo Rey",
+  "region": "Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/BELLO-LIANE-1-360x480.webp"
+ },
+ {
+  "slug": "benae-serge-gabriel",
+  "name": "BENAE Serge Gabriel",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Océan",
+  "region": "Sud",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/BENAE-Serge-Gabriel-1-360x480.webp"
+ },
+ {
+  "slug": "biba-francois",
+  "name": "BIBA François",
+  "party": "Parti Camerounais pour la Réconciliation Nationale",
+  "circonscription": "Sanaga Maritime",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/BIBA-Francois-Prostin-1-360x480.webp"
+ },
+ {
+  "slug": "biloa-tsilla-zitha",
+  "name": "BILOA TSILLA Zitha",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Océan",
+  "region": "Sud",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/biloa_tsilla_zitha_marie_madeleine.webp"
+ },
+ {
+  "slug": "bindoua-mathurin-germain",
+  "name": "BINDOUA Mathurin Germain",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Dja-et-Lobo",
+  "region": "Sud",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/BINDOUA-Mathurin-Germain-1-360x480.webp"
+ },
+ {
+  "slug": "bithbini-rosaline",
+  "name": "BITHBINI Rosaline",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Faro",
+  "region": "Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/BITHBINI-Rosaline-1-360x480.webp"
+ },
+ {
+  "slug": "bouba-moussa",
+  "name": "BOUBA MOUSSA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo Rey",
+  "region": "Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/BOUBA-MOUSSA-1-360x480.webp"
+ },
+ {
+  "slug": "cavaye-yeguie-djibril",
+  "name": "CAVAYE YEGUIE Djibril",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo Sava",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/CAVAYE_L9.webp"
+ },
+ {
+  "slug": "cecilia-dione-epie-njumbe",
+  "name": "CECILIA DIONE EPIE NJUMBE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Koupé-Manengouba",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/Cecilia-DIONNE-EPIE-NJUMBE-1-360x480.webp"
+ },
+ {
+  "slug": "dague-aicha-blanche",
+  "name": "DAGUE AÏCHA Blanche",
+  "party": "Mouvement pour la Défense de la République",
+  "circonscription": "Mayo-Kani Sud",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DAGUE-AICHA-Blanche-Jacqueline-1-360x480.webp"
+ },
+ {
+  "slug": "damdam-marie",
+  "name": "DAMDAM Marie",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Diamaré Centre",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DAMADAM-Marie-1-360x480.webp"
+ },
+ {
+  "slug": "dimbele-boui",
+  "name": "DIMBELE BOUI",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Kadey",
+  "region": "Est",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DIMBELE-BOUI-1-360x480.webp"
+ },
+ {
+  "slug": "dissake-nee-ekoka-marguerite-helene",
+  "name": "DISSAKE née EKOKA Marguerite Hélène",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Moungo Sud",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DISSAKE-nee-EKOKA-Marguerite-Helene-1-360x480.webp"
+ },
+ {
+  "slug": "djabou-marie-solange",
+  "name": "DJABOU Marie Solange",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Boumba et Ngoko",
+  "region": "Est",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DJABOU-Marie-Solange-1-360x480.webp"
+ },
+ {
+  "slug": "djeumeni-benilde",
+  "name": "DJEUMENI BENILDE",
+  "party": "Front social démocrate",
+  "circonscription": "Moungo Sud",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DJEMENI-BENILDE-1-360x480.webp"
+ },
+ {
+  "slug": "djibrilla-kaou",
+  "name": "DJIBRILLA KAOU",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Tsanaga Sud",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DJIBRILA-KAO-1-360x480.webp"
+ },
+ {
+  "slug": "djomgoue-paul-eric",
+  "name": "DJOMGOUE PAUL ERIC",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mfoundi",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DJOMGOUE-PAUL-ERIC-1-360x480.webp"
+ },
+ {
+  "slug": "donald-malomba-esembe",
+  "name": "DONALD MALOMBA ESEMBE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Buea Centre Urbain",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DONALD-MALOMBA-ESEMBE-1-360x480.webp"
+ },
+ {
+  "slug": "dongho-clement",
+  "name": "DONGHO Clément",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Menoua",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DONGO-Cl%C3%A9ment-1-360x480.webp"
+ },
+ {
+  "slug": "dooh-collins-albert-kouoh",
+  "name": "DOOH COLLINS Albert KOUOH",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Wouri Centre",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DOOH-1-360x480.webp"
+ },
+ {
+  "slug": "douvaouissa-aissa-hamadi",
+  "name": "DOUVAOUISSA AÏSSA HAMADI",
+  "party": "Union Nationale pour la Démocratie et le Progrès",
+  "circonscription": "Mayo Louti",
+  "region": "Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DOUVAOUISSA-AISSA-HAMADI-1-360x480.webp"
+ },
+ {
+  "slug": "ebangha-epse-agborntui-johanna",
+  "name": "EBANGHA Epse AGBORNTUI Johanna",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Manyu",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/EBANGHA-%C3%A9pse-AGBORNTUI-Johanna-1-360x480.webp"
+ },
+ {
+  "slug": "ekolle-peters",
+  "name": "EKOLLE Peters",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Meme Ouest",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/EKOLLE-Peters-1-360x480.webp"
+ },
+ {
+  "slug": "emabot-brigitte",
+  "name": "EMABOT Brigitte",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Menoua",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/EMABOT-Brigitte-1-360x480.webp"
+ },
+ {
+  "slug": "emah-etoundi-vincent-de-paul",
+  "name": "EMAH ETOUNDI VINCENT DE PAUL",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mfoundi",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/EMAH-ETOUNDI-VINCENT-DE-PAUL-1-360x480.webp"
+ },
+ {
+  "slug": "epoube-nee-eyoum-minono-lydienne",
+  "name": "EPOUBE née EYOUM MINONO Lydienne",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Moungo Nord",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/EYOUM-MINONO-%C3%A9pse-EPOUBE-Lydienne-1-360x480.webp"
+ },
+ {
+  "slug": "essama-nkoudou-christophe",
+  "name": "ESSAMA NKOUDOU Christophe",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": null,
+  "region": null,
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ESSAMA-NKOUDOU-C-1-360x480.webp"
+ },
+ {
+  "slug": "essomba-bengono-engelbert-alain",
+  "name": "ESSOMBA BENGONO Engelbert Alain",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mefou et Akono",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ESSOMBA-BENGONO-Engelbert-Alain-1-360x480.webp"
+ },
+ {
+  "slug": "essono-francis-lin-mathieu",
+  "name": "ESSONO Francis Lin Mathieu",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mfoundi",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ESSONO-Francis-Lin-Mathieu-1-360x480.webp"
+ },
+ {
+  "slug": "etombi-ikome-gladys",
+  "name": "ETOMBI IKOME Gladys",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Fako Est",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ETOMBI-BOLEVIE-Gladys-1-360x480.webp"
+ },
+ {
+  "slug": "etong-hilarione",
+  "name": "ETONG HILARIONE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Haute Sanaga",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ETONG-HILARION-2-360x480.webp"
+ },
+ {
+  "slug": "evina-ovambe-bernadette-epse-aboui",
+  "name": "EVINA OVAMBE Bernadette Epse ABOUI",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Dja-et-Lobo",
+  "region": "Sud",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/EVINA-OVAMBE-Bernadette-Epse-ABOUI-1-360x480.webp"
+ },
+ {
+  "slug": "elise-ndongo-moutome-epse-pokossy-ndoumbe",
+  "name": "Elise NDONGO MOUTOME Epse POKOSSY NDOUMBE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Wouri Est",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NDONGO-MOUTOME-Elise-epse-POKOSSI-DOUMBE-1-360x480.webp"
+ },
+ {
+  "slug": "fadimatou-sambo",
+  "name": "FADIMATOU SAMBO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo Rey",
+  "region": "Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/FADIMATOU-SAMBO-1-360x480.webp"
+ },
+ {
+  "slug": "fandja-gabriel",
+  "name": "FANDJA Gabriel",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Wouri Ouest",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/FANDJA-Gabriel-1-360x480.webp"
+ },
+ {
+  "slug": "feutheu-jean-claude",
+  "name": "FEUTHEU Jean Claude",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Ndé",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/FEUTHEU-Jean-Claude-1-360x480.webp"
+ },
+ {
+  "slug": "findi-stanley-mokondo",
+  "name": "FINDI STANLEY MOKONDO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Fako Est",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/FINDI-Stanley-MOKONDO-1-360x480.webp"
+ },
+ {
+  "slug": "fonge-fongouck-julius",
+  "name": "FONGE FONGOUCK Julius",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Koupé-Manengouba",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/FONGE-Julius-FONGOUCK-1-360x480.webp"
+ },
+ {
+  "slug": "ghimbop-josephine",
+  "name": "GHIMBOP Joséphine",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Bamboutos",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/GHIMBOP-SIMO-NDIFFO-Josephine-1-360x480.webp"
+ },
+ {
+  "slug": "gonondo-jean",
+  "name": "GONONDO Jean",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Tsanaga Nord",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/GONONDO-Jean-1-360x480.webp"
+ },
+ {
+  "slug": "guiswe-badoma",
+  "name": "GUISWE-BADOMA",
+  "party": "Mouvement pour la Défense de la République",
+  "circonscription": "Mayo-Kani Sud",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/GUISWE-BADOMA-1-360x480.webp"
+ },
+ {
+  "slug": "halia-moussa-moufta",
+  "name": "HALIA MOUSSA MOUFTA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mbéré",
+  "region": "Adamaoua",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/HALIA-MOUSSA-MOUFTA-1-360x480.webp"
+ },
+ {
+  "slug": "hamadou-sali",
+  "name": "HAMADOU SALI",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Diamaré Nord",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/HAMADOU-SALI-1-360x480.webp"
+ },
+ {
+  "slug": "haman-tchiouto",
+  "name": "HAMAN TCHIOUTO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Kani Nord",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/HAMAN-TCHIOUTO-1-360x480.webp"
+ },
+ {
+  "slug": "harouna-abdoulaye",
+  "name": "HAROUNA ABDOULAYE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo Louti",
+  "region": "Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/HAROUNA-ABDOULAYE-1-360x480.webp"
+ },
+ {
+  "slug": "ibrahima-bobbo",
+  "name": "IBRAHIMA BOBBO",
+  "party": "Union Nationale pour la Démocratie et le Progrès",
+  "circonscription": "Faro et Deo",
+  "region": "Adamaoua",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/IBRAHIMA-BOBBO-BELLO-1-360x480.webp"
+ },
+ {
+  "slug": "injoh-fo-o-ngang-prudencia",
+  "name": "INJOH FO’O NGANG Prudencia",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Momo Est",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/WhatsApp_Image_2022-06-24_at_202241-1-360x480.webp"
+ },
+ {
+  "slug": "jiha-tankoua",
+  "name": "JIHA TANKOUA",
+  "party": "Union Démocratique du Cameroun",
+  "circonscription": null,
+  "region": null,
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/JIHA-1-360x480.webp"
+ },
+ {
+  "slug": "juimo-siewe-monthe-claude",
+  "name": "JUIMO SIEWE MONTHE Claude",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Haut Nkam",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/JUIMO-SIEWE-MONTHE-Claude-1-360x480.webp"
+ },
+ {
+  "slug": "kamssouloum-abba-kabir",
+  "name": "KAMSSOULOUM Abba Kabir",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Logone et Chari",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/KAMSSOULOUM-ABBA-KABIR-1-360x480.webp"
+ },
+ {
+  "slug": "kenfack-sonna-ngneguim-anastasie",
+  "name": "KENFACK Sonna NGNEGUIM Anastasie",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Menoua",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/KENFACK-SONNA-NGUEGUIM-Anastasie-1-360x480.webp"
+ },
+ {
+  "slug": "koa-mfegue-laurentine-epse-mbede",
+  "name": "KOA MFEGUE Laurentine Épse MBEDE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mefou et Afamba",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/KOA-MFEGUE-Lauretine-%C3%A9pse-MBEDE-1-360x480.webp"
+ },
+ {
+  "slug": "koah-songo-gabriel",
+  "name": "KOAH SONGO Gabriel",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Lékié Ouest",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/KOA-SONGO-1-360x480.webp"
+ },
+ {
+  "slug": "kombo-gberi",
+  "name": "KOMBO GBERI",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Lom et Djerem",
+  "region": "Est",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/hon-kombo-gberi-vise-prst.webp"
+ },
+ {
+  "slug": "kouinche-albert",
+  "name": "KOUINCHE Albert",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Koung-Khi",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/KOUINCHE-Albert-1-360x480.webp"
+ },
+ {
+  "slug": "kum-john-nji",
+  "name": "KUM JOHN NJI",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Menchum Nord",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/KUM-JOHN-NJI-1-360x480.webp"
+ },
+ {
+  "slug": "kumase-simon",
+  "name": "KUMASE Simon",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mezam Sud",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/KUMASE-Simon-1-360x480.webp"
+ },
+ {
+  "slug": "kwarmba-solange",
+  "name": "KWARMBA Solange",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Tsanaga Nord",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/KWARMBA-Solange-1-360x480.webp"
+ },
+ {
+  "slug": "kwei-andrew-mngo",
+  "name": "KWEI Andrew MNGO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Bui Ouest",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/kwei_audrew.webp"
+ },
+ {
+  "slug": "kwemo-pierre",
+  "name": "KWEMO Pierre",
+  "party": "Union des Mouvements Socialistes",
+  "circonscription": "Haut Nkam",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/KWEMO-Pierre-1-360x480.webp"
+ },
+ {
+  "slug": "lawson-tabot-bakia",
+  "name": "LAWSON TABOT BAKIA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Kumba Centre Urbain",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/LAWSON-TABOT-BAKIA-1-360x480.webp"
+ },
+ {
+  "slug": "libii-li-ngue-ngue-cabral",
+  "name": "LIBII LI NGUE NGUE Cabral",
+  "party": "Parti Camerounais pour la Réconciliation Nationale",
+  "circonscription": "Nyong et Kellé",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/LIBI-LI-NGUE-CABRAL-1-360x480.webp"
+ },
+ {
+  "slug": "lukong-fostine-fomuy",
+  "name": "LUKONG Fostine FOMUY",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Bui Sud",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/LUKONG-Fostine-FOMUY-1-360x480.webp"
+ },
+ {
+  "slug": "magouo-salome",
+  "name": "MAGOUO-Salomé",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Kani Nord",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MAGOUO-Salome-1-360x480.webp"
+ },
+ {
+  "slug": "man-jacqueline-christiane",
+  "name": "MAN Jacqueline Christiane",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Kadey",
+  "region": "Est",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MAN-Jacqueline-Christiane-1-360x480.webp"
+ },
+ {
+  "slug": "manamourou-i-silikam",
+  "name": "MANAMOUROU I SILIKAM",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Danay Est",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MANAMOUROU-I-SILIKAM-1-360x480.webp"
+ },
+ {
+  "slug": "mandio-william-peter",
+  "name": "MANDIO William Peter",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mbam et Inoubou",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MANDIO-William-Peter-1-360x480.webp"
+ },
+ {
+  "slug": "manfouo-david",
+  "name": "MANFOUO David",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Bamboutos",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MANFOUO-David-1-360x480.webp"
+ },
+ {
+  "slug": "margaza-alaou-abal-aggi",
+  "name": "MARGAZA ALAOU ABAL AGGI",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Logone et Chari",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MARGAZA-ALAOU-ABAL-MAGGI-1-360x480.webp"
+ },
+ {
+  "slug": "mbakam-chouga-guillaume",
+  "name": "MBAKAM CHOUGA Guillaume",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Menoua",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MBAKAM-CHOUGA-Guillaume-1-360x480.webp"
+ },
+ {
+  "slug": "mbala-ngobo",
+  "name": "MBALA NGOBO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Nyong et Mfoumou",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MBALA-NGOBO-Cath%C3%A9rine-%C3%A9pse-MFOULA-1-360x480.webp"
+ },
+ {
+  "slug": "mbapte-jean-baptiste",
+  "name": "MBAPTE Jean Baptiste",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Moungo Sud",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MBAPTE-Jean-Baptiste-1-360x480.webp"
+ },
+ {
+  "slug": "mbarga-assembe-luc",
+  "name": "MBARGA ASSEMBE Luc",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Nyong et So’o",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MBARGA-ASSEMBE-Luc-Roger-1-360x480.webp"
+ },
+ {
+  "slug": "mbe-assae-mendomo-theodore-alexandre",
+  "name": "MBE ASSAE MENDOMO Théodore Alexandre",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Dja-et-Lobo",
+  "region": "Sud",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MBE-ASSAE-MENDOMO-Th%C3%A9odore-1-360x480.webp"
+ },
+ {
+  "slug": "mbede-pierre-petrus",
+  "name": "MBEDE Pierre Petrus",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Haut Nyong",
+  "region": "Est",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MBEDE-Pierre-Petrus-1-360x480.webp"
+ },
+ {
+  "slug": "mbeyo-o-josue",
+  "name": "MBEYO’O Josué",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mvila",
+  "region": "Sud",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MBEYO-O-Josue-1-360x480.webp"
+ },
+ {
+  "slug": "mbongyor-naomi-ngando",
+  "name": "MBONGYOR NAOMI NGANDO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Donga-Mantung Centre",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MBONGYOR-Naomi-NGANDO-1-360x480.webp"
+ },
+ {
+  "slug": "mbouangouere-rainatou-epse-mongwat",
+  "name": "MBOUANGOUERE Rainatou Epse MONGWAT",
+  "party": "Union Démocratique du Cameroun",
+  "circonscription": "Noun Centre",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MBOUANGOUERE-RAINATOU-Epse-MONGWAT-1-360x480.webp"
+ },
+ {
+  "slug": "mbuwir-tobias",
+  "name": "MBUWIR Tobias",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Bui Centre",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MBUWIR-Tobias-BANBONG-1-360x480.webp"
+ },
+ {
+  "slug": "mekongo-helene-epse-atangana",
+  "name": "MEKONGO Hélène Épse ATANGANA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Nyong et So’o",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MEKONGO-H%C3%A9l%C3%A8ne-%C3%A9pse-ATANGANA-1-360x480.webp"
+ },
+ {
+  "slug": "melingui-roger",
+  "name": "MELINGUI Roger",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mefou et Afamba",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MELINGUI-Roger-1-360x480.webp"
+ },
+ {
+  "slug": "memouna-mahamat",
+  "name": "MEMOUNA MAHAMAT",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo Banyo",
+  "region": "Adamaoua",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MEMOUNA-MAHAMAT-1-360x480.webp"
+ },
+ {
+  "slug": "menana-nee-nanga-marthe-georgette",
+  "name": "MENANA Née NANGA Marthe Georgette",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mfoundi",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MENANA-Ne-NANGA-Marthe-Georgette-1-360x480.webp"
+ },
+ {
+  "slug": "mengue-mezui-germain-durand",
+  "name": "MENGUE MEZUI Germain Durand",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Vallée-du-Ntem",
+  "region": "Sud",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MENGUE-MEZUI-Germain-Durand-1-360x480.webp"
+ },
+ {
+  "slug": "mohamadou-mahdi",
+  "name": "MOHAMADOU MAHDI",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo Banyo",
+  "region": "Adamaoua",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MOHAMADOU-MAHDI-1-360x480.webp"
+ },
+ {
+  "slug": "moluh-nourane-hassana",
+  "name": "MOLUH NOURANE HASSANA",
+  "party": "Parti Camerounais pour la Réconciliation Nationale",
+  "circonscription": "Wouri Est",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NOURANE-MOLUH-%C3%A9pse-FOTSING-HASSANA-1-360x480.webp"
+ },
+ {
+  "slug": "monjowa-lifaka-emilia",
+  "name": "MONJOWA LIFAKA Emilia",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Fako Ouest",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MONJOWA-LIFAKA-E-1-360x480.webp"
+ },
+ {
+  "slug": "moth-samuel-dieudonne",
+  "name": "MOTH Samuel Dieudonné",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Nkam",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MOTH-Samuel-Dieudonn%C3%A9-1-360x480.webp"
+ },
+ {
+  "slug": "moumini-oumarou",
+  "name": "MOUMINI OUMAROU",
+  "party": "Union Nationale pour la Démocratie et le Progrès",
+  "circonscription": "Mayo-Tsanaga Sud Est",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MOUMIMI-OUMAROU-1-360x480.webp"
+ },
+ {
+  "slug": "moussous-lississou",
+  "name": "MOUSSOUS LISSISSOU",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Danay Est",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MOSSOOUS-LISSISSOU-1-360x480.webp"
+ },
+ {
+  "slug": "moutymbo-rosette-julienne-epouse-ayayi",
+  "name": "MOUTYMBO Rosette Julienne épouse AYAYI",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Sanaga Maritime",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MOUTYMBO-epse-AYAYI-Rosette-Julienne-1-360x480.webp"
+ },
+ {
+  "slug": "mpon-francois-xavier",
+  "name": "MPON François Xavier",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mbam et Inoubou",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MPON-Francois-Xavier-1-360x480.webp"
+ },
+ {
+  "slug": "muyali-boya-mary-epse-meboko",
+  "name": "MUYALI BOYA Mary Epsé MEBOKO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Ndian",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/muyali-boya-ep-meboka-2-360x480.webp"
+ },
+ {
+  "slug": "mvondo-assam-bonaventure",
+  "name": "MVONDO ASSAM Bonaventure",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Dja-et-Lobo",
+  "region": "Sud",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/MVONDO-ASSAM-Bonaventure-1-360x480.webp"
+ },
+ {
+  "slug": "mariam-goni",
+  "name": "Mariam GONI",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Logone et Chari",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/mariam_goni.webp"
+ },
+ {
+  "slug": "nafissatou-alim",
+  "name": "NAFISSATOU ALIM",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": null,
+  "region": null,
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NAFISSATOU-ALIM-1-360x480.webp"
+ },
+ {
+  "slug": "nanga-mefant-berthe-epse-owono",
+  "name": "NANGA MEFANT Berthe Épse OWONO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Haut Nyong",
+  "region": "Est",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NANGA-MEFANT-Berthe-%C3%A9pse-OWONO-1-360x480.webp"
+ },
+ {
+  "slug": "ndam",
+  "name": "NDAM",
+  "party": "Union Démocratique du Cameroun",
+  "circonscription": "Noun Centre",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NDAM-1-360x480.webp"
+ },
+ {
+  "slug": "ndjip-bienvenu",
+  "name": "NDJIP Bienvenu",
+  "party": "Parti Camerounais pour la Réconciliation Nationale",
+  "circonscription": "Nyong et Kellé",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NDJIP-Bienvenu-1-360x480.webp"
+ },
+ {
+  "slug": "ndongo-essomba-jean-bernard",
+  "name": "NDONGO ESSOMBA Jean Bernard",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Lékié Est",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NDONGO-ESSOMBA-J-B-1-360x480.webp"
+ },
+ {
+  "slug": "ndongo-eteme-edgard",
+  "name": "NDONGO ETEME Edgard",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Lékié Est",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NDONGO-ETEME-Edgard-1-360x480.webp"
+ },
+ {
+  "slug": "ndoumou-nee-bekono-pauline",
+  "name": "NDOUMOU née BEKONO Pauline",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Dja-et-Lobo",
+  "region": "Sud",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/BEKONO-EBAH-Pauline-epse-NDOUMOU-1-360x480.webp"
+ },
+ {
+  "slug": "ndzie-frank-eric",
+  "name": "NDZIE Frank Eric",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mfoundi",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NDZIE-Francik-Eric-1-360x480.webp"
+ },
+ {
+  "slug": "ngaba-zogo-salome",
+  "name": "NGABA ZOGO Salomé",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Lékié Est",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NGABA-ZOGO-Salome-1-360x480.webp"
+ },
+ {
+  "slug": "ngah-estalla-tala",
+  "name": "NGAH Estalla Tala",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Bui Centre",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NGAH-Estalla-Tala-1-360x480.webp"
+ },
+ {
+  "slug": "ngahane",
+  "name": "NGAHANE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Wouri Est",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NGAHANE-1-360x480.webp"
+ },
+ {
+  "slug": "ngala-gerard-ndombang",
+  "name": "NGALA GERARD NDOMBANG",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Donga-Mantung Centre",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NGALA-GERARD-NDOMBANGbb-1-360x480.webp"
+ },
+ {
+  "slug": "ngalle-daniel-etongo",
+  "name": "NGALLE Daniel ETONGO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Ndian",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ngalle_daniel_etongo.webp"
+ },
+ {
+  "slug": "ngantcha-louis-henri",
+  "name": "NGANTCHA Louis Henri",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Moungo Nord",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NGANTCHA-Louis-Henri-1-360x480.webp"
+ },
+ {
+  "slug": "ngbanbaye-antoinette",
+  "name": "NGBANBAYE Antoinette",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Lom et Djerem",
+  "region": "Est",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NGBANBAYE-Antointte-1-360x480.webp"
+ },
+ {
+  "slug": "ngnegue-simon",
+  "name": "NGNEGUE Simon",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Noun Nord",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NGNEGUE-Simon-1-360x480.webp"
+ },
+ {
+  "slug": "ngo-issi-rolande",
+  "name": "NGO ISSI Rolande",
+  "party": "Parti Camerounais pour la Réconciliation Nationale",
+  "circonscription": "Nyong et Kellé",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NGO-ISSI-Rolande-Ad%C3%A8le-1-360x480.webp"
+ },
+ {
+  "slug": "ngo-yetna-marinette-epse-mbeleg",
+  "name": "NGO YETNA Marinette Epse MBELEG",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Sanaga Maritime",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NGO-YETNA-Rosette-%C3%A9pse-MBELEG-1-360x480.webp"
+ },
+ {
+  "slug": "ngoko-nambe-marie-louise",
+  "name": "NGOKO NAMBE Marie Louise",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Hauts-Plateaux",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NGOKO-MAMBE-Marie-Louise-Eps-TCHOUANTE-1-360x480.webp"
+ },
+ {
+  "slug": "nguenkam-epse-tchouaga-marie-louise",
+  "name": "NGUENKAM Epse TCHOUAGA Marie Louise",
+  "party": "Union des Mouvements Socialistes",
+  "circonscription": "Haut Nkam",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NGUEKAM-Epse-TCHOUAGA-Marie-Louise-1-360x480.webp"
+ },
+ {
+  "slug": "nikina-pierre",
+  "name": "NIKINA Pierre",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Danay Est",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NIKINA-Pierre-1-360x480.webp"
+ },
+ {
+  "slug": "nintcheu-jean-michel",
+  "name": "NINTCHEU Jean Michel",
+  "party": "Front social démocrate",
+  "circonscription": "Wouri Est",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NINTCHEU-Jean-Michel-1-360x480.webp"
+ },
+ {
+  "slug": "njingum-musa-mbutoh",
+  "name": "NJINGUM MUSA MBUTOH",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Ngo-Ketunja",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/njingum-musa-1-360x480.webp"
+ },
+ {
+  "slug": "njong-evaristus-ndim",
+  "name": "NJONG EVARISTUS NDIM",
+  "party": "Front social démocrate",
+  "circonscription": "Boyo",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NJONG-Evaristus-NDIM-1-360x480.webp"
+ },
+ {
+  "slug": "njume-peter-ambang",
+  "name": "NJUME Peter AMBANG",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Ndian",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NJUME-Peter-AMBANG-1-360x480.webp"
+ },
+ {
+  "slug": "nkodo-dang-roger",
+  "name": "NKODO DANG Roger",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Nyong et Mfoumou",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NKODO-DANG-ROGER-1-360x480.webp"
+ },
+ {
+  "slug": "nestus-fru-manju",
+  "name": "Nestus FRU MANJU",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mezam Centre",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/Nestus-FRU-MANJU-1-360x480.webp"
+ },
+ {
+  "slug": "n-nolo-marie-suzanne-epse-onobiono",
+  "name": "N’NOLO Marie Suzanne Épse ONOBIONO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mbam et Inoubou",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/NNOLO-epse-ONOBIONO-Marie-Suzane-1-360x480.webp"
+ },
+ {
+  "slug": "osih-joshua",
+  "name": "OSIH JOSHUA",
+  "party": "Front social démocrate",
+  "circonscription": "Wouri Centre",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/Joshua-NAMBANGIOSIH-1-360x480.webp"
+ },
+ {
+  "slug": "oumoul-koulchoumi-epse-mohamadou-ahidjo",
+  "name": "OUMOUL KOULCHOUMI Épse MOHAMADOU AHIDJO",
+  "party": "Union Nationale pour la Démocratie et le Progrès",
+  "circonscription": "Bénoué Ouest",
+  "region": "Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/OUMOUL-KOULTCHOUMI-Epse-AHIDJO-MOHAMADOU-1-360x480.webp"
+ },
+ {
+  "slug": "ousmanou-dawai",
+  "name": "OUSMANOU DAWAÏ",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Tsanaga Nord",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/OUSMANOU-DAWAI-1-360x480.webp"
+ },
+ {
+  "slug": "pongoh-emmanuel",
+  "name": "PONGOH Emmanuel",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Wouri Sud",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/PONGOH-Emmanuel-1-360x480.webp"
+ },
+ {
+  "slug": "prince-mikody-ange-gilbert",
+  "name": "PRINCE MIKODY Ange Gilbert",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Boumba et Ngoko",
+  "region": "Est",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/PRINCE-MIKODY-Ange-Gilbert-1-360x480.webp"
+ },
+ {
+  "slug": "salamana-amadou-ali-ii",
+  "name": "SALAMANA AMADOU ALI II",
+  "party": "Front pour le Salut National du Cameroun",
+  "circonscription": "Diamaré Centre",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/SALAMANA-AMADOU-ALI-II-1-360x480.webp"
+ },
+ {
+  "slug": "salomon-douvogo",
+  "name": "SALOMON DOUVOGO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo Sava",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/SALOMON-DOUVOGO-1-360x480.webp"
+ },
+ {
+  "slug": "sambo-galdima",
+  "name": "SAMBO Galdima",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Diamaré Sud",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/SAMBO-GALDIMA-1-360x480.webp"
+ },
+ {
+  "slug": "sarou-bernadette",
+  "name": "SAROU Bernadette",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Kani Nord",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/SARAOU-Bernadette-1-360x480.webp"
+ },
+ {
+  "slug": "saya-kaigama",
+  "name": "SAYA KAIGAMA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mbam et Kim",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/Saya_moustapha2-1-360x480.webp"
+ },
+ {
+  "slug": "sime-pierre",
+  "name": "SIME Pierre",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Moungo Nord",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/SIME-Pierre-1-360x480.webp"
+ },
+ {
+  "slug": "sohaing-colette",
+  "name": "SOHAING Colette",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Koung-Khi",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/KAM-Colette-%C3%A9pse-SOHAING-1-360x480.webp"
+ },
+ {
+  "slug": "soppo-toute-marlyse",
+  "name": "SOPPO TOUTE MARLYSE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Wouri Centre",
+  "region": "Littoral",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/SOPPO-TOUTE-MARLYSE-1-360x480.webp"
+ },
+ {
+  "slug": "tabouli-celestin",
+  "name": "TABOULI Celestin",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Danay Sud",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/TABOULI-Celestin-1-360x480.webp"
+ },
+ {
+  "slug": "tak-bienvenu",
+  "name": "TAK Bienvenu",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Lom et Djerem",
+  "region": "Est",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/TAK-Bienvenu-1-360x480.webp"
+ },
+ {
+  "slug": "tanefo-jean-marie",
+  "name": "TANEFO Jean Marie",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Bamboutos",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/TANEFO-Jean-Marie-1-360x480.webp"
+ },
+ {
+  "slug": "tassi-evelyne-chantale-epse-ayissi",
+  "name": "TASSI Evelyne Chantale Epse AYISSI",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Lékié Ouest",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/TASSI-Eveline-Chantal-Denise-epse-AYISSI-1-360x480.webp"
+ },
+ {
+  "slug": "tchagna-jaqueline-reve-angeline",
+  "name": "TCHAGNA Jaqueline Rêve Angeline",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Ndé",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/TCHAGNA-Jaceline-Reve-Ang%C3%A8line-1-360x480.webp"
+ },
+ {
+  "slug": "tchende-mahama",
+  "name": "TCHENDE MAHAMA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo-Tsanaga Nord",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/TCHENDE-MAHAMA-1-360x480.webp"
+ },
+ {
+  "slug": "tekoura-paul-blaise",
+  "name": "TEKOURA Paul Blaise",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Kadey",
+  "region": "Est",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/TEKOURA-Paul-Blaise-1-360x480.webp"
+ },
+ {
+  "slug": "teku-tanyi-teku",
+  "name": "TEKU TANYI TEKU",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Manyu",
+  "region": "Sud-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/TEKU-TANYI-TEKU-1-360x480.webp"
+ },
+ {
+  "slug": "tikobau-pierre-marie",
+  "name": "TIKOBAU Pierre Marie",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Menoua",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/TIKOBAU-Pierre-Marie-1-360x480.webp"
+ },
+ {
+  "slug": "toukam-angele-tela",
+  "name": "TOUKAM Angèle Tela",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mifi",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/TOUKAM-Ang%C3%A8le-1-360x480.webp"
+ },
+ {
+  "slug": "tsingang-flobert",
+  "name": "TSINGANG Flobert",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mifi",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/TSINGANG-Flobert-1-360x480.webp"
+ },
+ {
+  "slug": "theodore-datouo",
+  "name": "Théodore DATOUO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Hauts-Plateaux",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/DATOUO-THEODORE-1-360x480.webp"
+ },
+ {
+  "slug": "wa-mathurin",
+  "name": "WA Mathurin",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Bamboutos",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/WA-Mathurin-Martial-1-360x480.webp"
+ },
+ {
+  "slug": "wainachi-honorine",
+  "name": "WAINACHI Honorine",
+  "party": "Front social démocrate",
+  "circonscription": "Boyo",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/WAINACHI-NENGTOH-Honourine-1-360x480.webp"
+ },
+ {
+  "slug": "wallang-richard-ebua",
+  "name": "WALLANG Richard EBUA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Menchum Sud",
+  "region": "Nord-Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/wallang_richard_ebua.webp"
+ },
+ {
+  "slug": "yakouba-yaya",
+  "name": "YAKOUBA YAYA",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mayo Sava",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/YAKOUBA-YAYA-1-360x480.webp"
+ },
+ {
+  "slug": "yaouba-alhadji",
+  "name": "YAOUBA ALHADJI",
+  "party": "Union Nationale pour la Démocratie et le Progrès",
+  "circonscription": "Vina",
+  "region": "Adamaoua",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/YAOUBA-ALHADJI-1-360x480.webp"
+ },
+ {
+  "slug": "yaya-doumba-marius",
+  "name": "YAYA DOUMBA Marius",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mbéré",
+  "region": "Adamaoua",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/YAYA-DOUMBA-Marius-1-360x480.webp"
+ },
+ {
+  "slug": "yeba-judith-sama-epse-mouokuio",
+  "name": "YEBA Judith SAMA Epse MOUOKUIO",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mfoundi",
+  "region": "Centre",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/YEBA-Judih-SAMA-1-360x480.webp"
+ },
+ {
+  "slug": "youmo-koupit-adamou",
+  "name": "YOUMO KOUPIT ADAMOU",
+  "party": "Union Démocratique du Cameroun",
+  "circonscription": "Noun Centre",
+  "region": "Ouest",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/YOUMO-NKOUPIT-ADAMOU-1-360x480.webp"
+ },
+ {
+  "slug": "zam-jean-jacques-noel",
+  "name": "ZAM Jean Jacques Noel",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Mvila",
+  "region": "Sud",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ZAM-Jean-Jacques-Noel-1-360x480.webp"
+ },
+ {
+  "slug": "zondol-herssesse",
+  "name": "ZONDOL HERSSESSE",
+  "party": "Rassemblement démocratique du peuple camerounais",
+  "circonscription": "Diamaré Ouest",
+  "region": "Extreme Nord",
+  "photoUrl": "https://assnatcm.com/cms-api/media/file/ZONDOL-HERSSESSE-1-360x480.webp"
+ }
+]

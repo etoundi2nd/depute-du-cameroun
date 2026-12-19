@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Députés du Cameroun — 10e législature</title>
+  <meta name="description" content="Les 180 députés de l'Assemblée nationale du Cameroun : photo, parti, région, circonscription et ethnie, avec filtres.">
+  <meta name="theme-color" content="#0b6b3a">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'><rect width='1' height='2' fill='%23007a5e'/><rect x='1' width='1' height='2' fill='%23ce1126'/><rect x='2' width='1' height='2' fill='%23fcd116'/></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="top-inner">
+      <h1>Députés du Cameroun <span>10e législature</span></h1>
+      <div class="toolbar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.41 1.4-5.4-5.39A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
+          <input id="q" type="search" placeholder="Nom, circonscription…" autocomplete="off" aria-label="Rechercher un député">
+        </label>
+        <button id="open-filters" class="btn-filters" type="button" aria-controls="filters" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v2H3zm4 6h10v2H7zm3 6h4v2h-4z"/></svg>
+          Filtres <b id="filter-count" hidden></b>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="filters" class="filters" aria-label="Filtres">
+      <div class="sheet-head">
+        <h2>Filtres</h2>
+        <button type="button" class="link" id="reset">Tout effacer</button>
+        <button type="button" class="close" id="close-filters" aria-label="Fermer">×</button>
+      </div>
+      <div class="sheet-body">
+        <fieldset data-key="region"><legend>Région</legend><div class="opts"></div></fieldset>
+        <fieldset data-key="party"><legend>Parti</legend><div class="opts"></div></fieldset>
+        <fieldset data-key="tribe"><legend>Ethnie</legend><div class="opts"></div></fieldset>
+      </div>
+      <div class="sheet-foot">
+        <button type="button" class="btn-primary" id="apply">Voir <span id="apply-count">0</span> députés</button>
+      </div>
+    </aside>
+    <div class="scrim" id="scrim" hidden></div>
+
+    <main>
+      <div class="results-head">
+        <p id="count" role="status" aria-live="polite"></p>
+        <div id="chips" class="chips"></div>
+      </div>
+      <ul id="grid" class="grid"></ul>
+      <p id="empty" class="empty" hidden>Aucun député ne correspond à ces filtres.</p>
+    </main>
+  </div>
+
+  <dialog id="detail" aria-labelledby="d-name">
+    <form method="dialog"><button class="close" aria-label="Fermer">×</button></form>
+    <div class="d-body"></div>
+  </dialog>
+
+  <footer class="foot">
+    <p>Sources : <a href="https://assnatcm.com/fr/deputes/annuaire" rel="noopener">Assemblée nationale du Cameroun</a> (photos, noms, partis, circonscriptions) et <a href="https://fr.wikipedia.org/wiki/Liste_des_d%C3%A9put%C3%A9s_de_la_Xe_l%C3%A9gislature_de_la_r%C3%A9publique_du_Cameroun" rel="noopener">Wikipédia</a>.
+    Les ethnies marquées <span class="est">≈</span> sont estimées à partir de la circonscription et peuvent être inexactes.</p>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
