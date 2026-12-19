@@ -43,4 +43,4 @@ python3 -m http.server -d public 8000
 - **Build command** : *(vide)* — ou `python3 scripts/build.py`
 - **Build output directory** : `public`
 
-Ou en ligne de commande : `npx wrangler pages deploy public --project-name depute-du-cameroun`
+Ou en ligne de commande : `npx wrangler pages deploy public --project-name les-deputes-du-cameroun`
