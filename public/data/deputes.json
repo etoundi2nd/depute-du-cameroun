@@ -1314,8 +1314,8 @@
   "partyName": "Rassemblement démocratique du peuple camerounais",
   "region": "Littoral",
   "circonscription": "Nkam",
-  "tribe": null,
-  "tribeConfidence": null,
+  "tribe": "Banen",
+  "tribeConfidence": "manual",
   "note": null,
   "photo": "photos/moth-samuel-dieudonne.webp"
  },

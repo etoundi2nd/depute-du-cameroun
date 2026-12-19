@@ -1,51 +1,165 @@
 {
  "_comment": "Per-deputy corrections, keyed by slug. Any field here (region, circonscription, tribe, tribeConfidence) replaces the scraped/guessed value. Set tribeConfidence to 'manual' for values you have verified.",
  "_confidence": "high = strong name + area signal, low = guessed from circonscription only, manual = verified by a human",
-
- "abiassou-ernest": {"region": "Nord", "note": "Absent de la fiche officielle. Probable successeur FSNC (Bénoué Est ou Mayo-Louti)."},
- "ahmadou-mohamadou": {"region": "Nord", "note": "Absent de la fiche officielle. Probable successeur FSNC (Bénoué Est ou Mayo-Louti)."},
- "jiha-tankoua": {"region": "Ouest", "circonscription": "Noun Centre", "tribe": "Bamoun", "tribeConfidence": "high", "note": "Remplace Patricia Tomaino Ndam Njoya (UDC, Noun Centre)."},
- "essama-nkoudou-christophe": {"tribe": null, "note": "Circonscription absente de la fiche officielle."},
- "nafissatou-alim": {"tribe": null, "note": "Circonscription absente de la fiche officielle."},
-
- "djomgoue-paul-eric": {"tribe": "Bamiléké", "tribeConfidence": "high"},
- "yeba-judith-sama-epse-mouokuio": {"tribe": "Bassa", "tribeConfidence": "low"},
- "moluh-nourane-hassana": {"tribe": "Bamoun", "tribeConfidence": "high"},
- "ngahane": {"tribe": "Bamiléké", "tribeConfidence": "high"},
- "nintcheu-jean-michel": {"tribe": "Bamiléké", "tribeConfidence": "high"},
- "fandja-gabriel": {"tribe": "Bamiléké", "tribeConfidence": "low"},
- "osih-joshua": {"tribe": null},
- "dooh-collins-albert-kouoh": {"tribeConfidence": "high"},
- "elise-ndongo-moutome-epse-pokossy-ndoumbe": {"tribeConfidence": "high"},
- "soppo-toute-marlyse": {"tribeConfidence": "high"},
- "djeumeni-benilde": {"tribe": "Bamiléké", "tribeConfidence": "high"},
- "ngantcha-louis-henri": {"tribe": "Bamiléké", "tribeConfidence": "high"},
- "sime-pierre": {"tribe": "Bamiléké", "tribeConfidence": "low"},
- "mbapte-jean-baptiste": {"tribe": "Bamiléké", "tribeConfidence": "low"},
- "biba-francois": {"tribeConfidence": "high"},
- "ngo-yetna-marinette-epse-mbeleg": {"tribeConfidence": "high"},
- "libii-li-ngue-ngue-cabral": {"tribeConfidence": "high"},
- "ndjip-bienvenu": {"tribeConfidence": "high"},
- "ngo-issi-rolande": {"tribeConfidence": "high"},
- "agbwah-ntiba-eric": {"tribe": null},
- "emah-etoundi-vincent-de-paul": {"tribeConfidence": "high"},
- "cavaye-yeguie-djibril": {"tribeConfidence": "low"},
- "salomon-douvogo": {"tribe": null},
- "damdam-marie": {"tribe": null},
- "zondol-herssesse": {"tribe": null},
- "adama-epse-djibrine": {"tribe": null},
- "kamssouloum-abba-kabir": {"tribe": "Kanouri", "tribeConfidence": "low"},
- "mariam-goni": {"tribe": "Kanouri", "tribeConfidence": "low"},
- "ali-adjit": {"tribe": "Arabe Choa", "tribeConfidence": "low"},
- "baoro-theophile": {"tribeConfidence": "high"},
- "yaya-doumba-marius": {"tribeConfidence": "high"},
- "halia-moussa-moufta": {"tribe": "Peul (Foulbé)", "tribeConfidence": "low"},
- "oumoul-koulchoumi-epse-mohamadou-ahidjo": {"tribeConfidence": "high"},
- "ndam": {"tribeConfidence": "high"},
- "youmo-koupit-adamou": {"tribeConfidence": "high"},
- "mbouangouere-rainatou-epse-mongwat": {"tribeConfidence": "high"},
- "ngnegue-simon": {"tribeConfidence": "high"},
- "mengue-mezui-germain-durand": {"tribeConfidence": "low"},
- "adamu-edward-lambe": {"tribe": null},
- "kum-john-nji": {"tribe": null}
+ "abiassou-ernest": {
+  "region": "Nord",
+  "note": "Absent de la fiche officielle. Probable successeur FSNC (Bénoué Est ou Mayo-Louti)."
+ },
+ "ahmadou-mohamadou": {
+  "region": "Nord",
+  "note": "Absent de la fiche officielle. Probable successeur FSNC (Bénoué Est ou Mayo-Louti)."
+ },
+ "jiha-tankoua": {
+  "region": "Ouest",
+  "circonscription": "Noun Centre",
+  "tribe": "Bamoun",
+  "tribeConfidence": "high",
+  "note": "Remplace Patricia Tomaino Ndam Njoya (UDC, Noun Centre)."
+ },
+ "essama-nkoudou-christophe": {
+  "tribe": null,
+  "note": "Circonscription absente de la fiche officielle."
+ },
+ "nafissatou-alim": {
+  "tribe": null,
+  "note": "Circonscription absente de la fiche officielle."
+ },
+ "djomgoue-paul-eric": {
+  "tribe": "Bamiléké",
+  "tribeConfidence": "high"
+ },
+ "yeba-judith-sama-epse-mouokuio": {
+  "tribe": "Bassa",
+  "tribeConfidence": "low"
+ },
+ "moluh-nourane-hassana": {
+  "tribe": "Bamoun",
+  "tribeConfidence": "high"
+ },
+ "ngahane": {
+  "tribe": "Bamiléké",
+  "tribeConfidence": "high"
+ },
+ "nintcheu-jean-michel": {
+  "tribe": "Bamiléké",
+  "tribeConfidence": "high"
+ },
+ "fandja-gabriel": {
+  "tribe": "Bamiléké",
+  "tribeConfidence": "low"
+ },
+ "osih-joshua": {
+  "tribe": null
+ },
+ "dooh-collins-albert-kouoh": {
+  "tribeConfidence": "high"
+ },
+ "elise-ndongo-moutome-epse-pokossy-ndoumbe": {
+  "tribeConfidence": "high"
+ },
+ "soppo-toute-marlyse": {
+  "tribeConfidence": "high"
+ },
+ "djeumeni-benilde": {
+  "tribe": "Bamiléké",
+  "tribeConfidence": "high"
+ },
+ "ngantcha-louis-henri": {
+  "tribe": "Bamiléké",
+  "tribeConfidence": "high"
+ },
+ "sime-pierre": {
+  "tribe": "Bamiléké",
+  "tribeConfidence": "low"
+ },
+ "mbapte-jean-baptiste": {
+  "tribe": "Bamiléké",
+  "tribeConfidence": "low"
+ },
+ "biba-francois": {
+  "tribeConfidence": "high"
+ },
+ "ngo-yetna-marinette-epse-mbeleg": {
+  "tribeConfidence": "high"
+ },
+ "libii-li-ngue-ngue-cabral": {
+  "tribeConfidence": "high"
+ },
+ "ndjip-bienvenu": {
+  "tribeConfidence": "high"
+ },
+ "ngo-issi-rolande": {
+  "tribeConfidence": "high"
+ },
+ "agbwah-ntiba-eric": {
+  "tribe": null
+ },
+ "emah-etoundi-vincent-de-paul": {
+  "tribeConfidence": "high"
+ },
+ "cavaye-yeguie-djibril": {
+  "tribeConfidence": "low"
+ },
+ "salomon-douvogo": {
+  "tribe": null
+ },
+ "damdam-marie": {
+  "tribe": null
+ },
+ "zondol-herssesse": {
+  "tribe": null
+ },
+ "adama-epse-djibrine": {
+  "tribe": null
+ },
+ "kamssouloum-abba-kabir": {
+  "tribe": "Kanouri",
+  "tribeConfidence": "low"
+ },
+ "mariam-goni": {
+  "tribe": "Kanouri",
+  "tribeConfidence": "low"
+ },
+ "ali-adjit": {
+  "tribe": "Arabe Choa",
+  "tribeConfidence": "low"
+ },
+ "baoro-theophile": {
+  "tribeConfidence": "high"
+ },
+ "yaya-doumba-marius": {
+  "tribeConfidence": "high"
+ },
+ "halia-moussa-moufta": {
+  "tribe": "Peul (Foulbé)",
+  "tribeConfidence": "low"
+ },
+ "oumoul-koulchoumi-epse-mohamadou-ahidjo": {
+  "tribeConfidence": "high"
+ },
+ "ndam": {
+  "tribeConfidence": "high"
+ },
+ "youmo-koupit-adamou": {
+  "tribeConfidence": "high"
+ },
+ "mbouangouere-rainatou-epse-mongwat": {
+  "tribeConfidence": "high"
+ },
+ "ngnegue-simon": {
+  "tribeConfidence": "high"
+ },
+ "mengue-mezui-germain-durand": {
+  "tribeConfidence": "low"
+ },
+ "adamu-edward-lambe": {
+  "tribe": null
+ },
+ "kum-john-nji": {
+  "tribe": null
+ },
+ "moth-samuel-dieudonne": {
+  "tribe": "Banen",
+  "tribeConfidence": "manual"
+ }
 }
