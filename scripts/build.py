@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Merge data/annuaire.json + tribe guesses + data/overrides.json into public/data/deputes.json."""
+"""Merge data/annuaire.json + data/overrides.json into public/data/deputes.json.
+
+Region of origin defaults to the region of the circonscription (confidence "low")."""
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 load = lambda p: json.loads((ROOT / p).read_text())
 
+VALID = {"Adamaoua", "Centre", "Est", "Extrême-Nord", "Littoral", "Nord", "Nord-Ouest", "Ouest", "Sud", "Sud-Ouest"}
 REGIONS = {"Extreme Nord": "Extrême-Nord", "Extrême Nord": "Extrême-Nord"}
 PARTIES = {
     "Rassemblement démocratique du peuple camerounais": "RDPC",
@@ -19,7 +22,6 @@ PARTIES = {
 }
 
 annuaire = load("data/annuaire.json")
-by_circ = load("data/tribes-by-circonscription.json")
 overrides = load("data/overrides.json")
 
 out = []
@@ -27,23 +29,25 @@ for d in annuaire:
     o = overrides.get(d["slug"], {})
     circ = o.get("circonscription", d["circonscription"])
     region = o.get("region", d["region"])
-    guess = by_circ.get(circ) if circ else None
-    tribe = o.get("tribe", guess)
-    conf = o.get("tribeConfidence", "low" if tribe else None) if tribe else None
+    region = REGIONS.get(region, region)
+    origin = REGIONS.get(o.get("origin", region), o.get("origin", region))
+    if origin and origin not in VALID:
+        raise SystemExit(f"{d['slug']}: région d'origine inconnue « {origin} »")
+    conf = o.get("originConfidence", "low") if origin else None
     out.append({
         "slug": d["slug"],
         "name": d["name"],
         "party": PARTIES.get(d["party"], d["party"]),
         "partyName": d["party"],
-        "region": REGIONS.get(region, region),
+        "region": region,
         "circonscription": circ,
-        "tribe": tribe,
-        "tribeConfidence": conf,
+        "origin": origin,
+        "originConfidence": conf,
         "note": o.get("note"),
         "photo": f"photos/{d['slug']}.webp",
     })
 
 (ROOT / "public/data/deputes.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
-missing = [d["name"] for d in out if not d["tribe"]]
-print(f"{len(out)} députés · {len(missing)} sans ethnie:")
+missing = [d["name"] for d in out if not d["origin"]]
+print(f"{len(out)} députés · {len(missing)} sans région d'origine:")
 for n in missing: print("  -", n)

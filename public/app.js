@@ -1,7 +1,7 @@
-const KEYS = ["region", "party", "tribe"];
-const LABELS = { region: "Région", party: "Parti", tribe: "Ethnie" };
+const KEYS = ["region", "origin", "party"];
+const LABELS = { region: "Élu·e en", origin: "Originaire de", party: "Parti" };
 const UNKNOWN = "__none__";
-const UNKNOWN_LABEL = { region: "Non renseignée", party: "Non renseigné", tribe: "À compléter" };
+const UNKNOWN_LABEL = { region: "Non renseignée", origin: "À compléter", party: "Non renseigné" };
 const PARTY_COLORS = {
   RDPC: "#1f6fb5", SDF: "#1a8a3f", UNDP: "#2b9bd6", UDC: "#d97a00",
   PCRN: "#7a3db8", FSNC: "#c0392b", MDR: "#8d6e63", UMS: "#e84393",
@@ -13,7 +13,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(
 const valueOf = (d, key) => d[key] || UNKNOWN;
 const labelOf = (key, v) => (v === UNKNOWN ? UNKNOWN_LABEL[key] : v);
 
-const state = { q: "", region: new Set(), party: new Set(), tribe: new Set() };
+const state = { q: "", region: new Set(), origin: new Set(), party: new Set() };
 let deputes = [];
 const totals = {};
 
@@ -34,7 +34,7 @@ function writeHash() {
 /* ---------- Filtering ---------- */
 function matches(d, skipKey) {
   if (state.q) {
-    const hay = norm(`${d.name} ${d.circonscription} ${d.region} ${d.tribe} ${d.party} ${d.partyName}`);
+    const hay = norm(`${d.name} ${d.circonscription} ${d.region} ${d.origin} ${d.party} ${d.partyName}`);
     if (!norm(state.q).split(/\s+/).every((t) => hay.includes(t))) return false;
   }
   for (const k of KEYS) {
@@ -44,10 +44,10 @@ function matches(d, skipKey) {
 }
 
 /* ---------- Rendering ---------- */
-function tribeHtml(d) {
-  if (!d.tribe) return `<span class="tribe unknown">Ethnie à compléter</span>`;
-  const est = d.tribeConfidence === "low" ? ` <span class="est" title="Estimée d'après la circonscription">≈</span>` : "";
-  return `<span class="tribe">${esc(d.tribe)}${est}</span>`;
+function originHtml(d) {
+  if (!d.origin) return `<span class="origin unknown">Origine à compléter</span>`;
+  const est = d.originConfidence === "low" ? ` <span class="est" title="Supposée être la région de la circonscription">≈</span>` : "";
+  return `<span class="origin">Originaire : ${esc(d.origin)}${est}</span>`;
 }
 
 function cardHtml(d, i) {
@@ -58,7 +58,7 @@ function cardHtml(d, i) {
       <p class="name">${esc(d.name)}</p>
       <span class="party" style="--c:${PARTY_COLORS[d.party] || "#888"}"><i></i>${esc(d.party)}</span>
       <span class="meta">${esc(loc)}</span>
-      ${tribeHtml(d)}
+      ${originHtml(d)}
     </div>
   </button></li>`;
 }
@@ -108,18 +108,18 @@ function render() {
 /* ---------- Detail ---------- */
 function openDetail(d) {
   const loc = (v) => esc(v || "Non renseignée");
-  const tribe = d.tribe
-    ? `${esc(d.tribe)}${d.tribeConfidence === "low" ? ' <span class="est">≈ estimée</span>' : ""}`
-    : '<span class="tribe unknown">À compléter</span>';
+  const origin = d.origin
+    ? `${esc(d.origin)}${d.originConfidence === "low" ? ' <span class="est">≈ supposée</span>' : ""}`
+    : '<span class="origin unknown">À compléter</span>';
   $("#detail .d-body").innerHTML = `
     <img src="${esc(d.photo)}" alt="Portrait de ${esc(d.name)}">
     <div class="d-info">
       <h2 id="d-name">${esc(d.name)}</h2>
       <span class="party" style="--c:${PARTY_COLORS[d.party] || "#888"}"><i></i>${esc(d.partyName)} (${esc(d.party)})</span>
       <dl>
-        <dt>Région</dt><dd>${loc(d.region)}</dd>
         <dt>Circonscription</dt><dd>${loc(d.circonscription)}</dd>
-        <dt>Ethnie</dt><dd>${tribe}</dd>
+        <dt>Région d'élection</dt><dd>${loc(d.region)}</dd>
+        <dt>Région d'origine</dt><dd>${origin}</dd>
       </dl>
       ${d.note ? `<p class="note">${esc(d.note)}</p>` : ""}
       <a href="https://assnatcm.com/fr/deputes/annuaire/${encodeURIComponent(d.slug)}" target="_blank" rel="noopener">Fiche officielle ↗</a>
