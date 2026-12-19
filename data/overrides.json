@@ -5,8 +5,8 @@
  "abiassou-ernest": {"region": "Nord", "note": "Absent de la fiche officielle. Probable successeur FSNC (Bénoué Est ou Mayo-Louti)."},
  "ahmadou-mohamadou": {"region": "Nord", "note": "Absent de la fiche officielle. Probable successeur FSNC (Bénoué Est ou Mayo-Louti)."},
  "jiha-tankoua": {"region": "Ouest", "circonscription": "Noun Centre", "origin": "Ouest", "originConfidence": "high", "note": "Remplace Patricia Tomaino Ndam Njoya (UDC, Noun Centre)."},
- "essama-nkoudou-christophe": {"origin": null, "note": "Circonscription absente de la fiche officielle."},
- "nafissatou-alim": {"origin": null, "note": "Circonscription absente de la fiche officielle."},
+ "essama-nkoudou-christophe": {"origin": "Centre", "originConfidence": "manual", "note": "Circonscription absente de la fiche officielle."},
+ "nafissatou-alim": {"origin": "Nord", "originConfidence": "manual", "note": "Circonscription absente de la fiche officielle."},
 
  "moth-samuel-dieudonne": {"origin": "Centre", "originConfidence": "high", "note": "Banen (Mbam-et-Inoubou)."},
  "osih-joshua": {"origin": "Sud-Ouest", "originConfidence": "manual", "note": "Originaire du département de la Ndian."},

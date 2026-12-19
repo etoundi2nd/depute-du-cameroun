@@ -582,8 +582,8 @@
   "partyName": "Rassemblement démocratique du peuple camerounais",
   "region": null,
   "circonscription": null,
-  "origin": null,
-  "originConfidence": null,
+  "origin": "Centre",
+  "originConfidence": "manual",
   "note": "Circonscription absente de la fiche officielle.",
   "photo": "photos/essama-nkoudou-christophe.webp"
  },
@@ -1410,8 +1410,8 @@
   "partyName": "Rassemblement démocratique du peuple camerounais",
   "region": null,
   "circonscription": null,
-  "origin": null,
-  "originConfidence": null,
+  "origin": "Nord",
+  "originConfidence": "manual",
   "note": "Circonscription absente de la fiche officielle.",
   "photo": "photos/nafissatou-alim.webp"
  },
