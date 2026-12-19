@@ -5,7 +5,7 @@
  "abiassou-ernest": {"region": "Nord", "note": "Absent de la fiche officielle. Probable successeur FSNC (Bénoué Est ou Mayo-Louti)."},
  "ahmadou-mohamadou": {"region": "Nord", "note": "Absent de la fiche officielle. Probable successeur FSNC (Bénoué Est ou Mayo-Louti)."},
  "jiha-tankoua": {"region": "Ouest", "circonscription": "Noun Centre", "origin": "Ouest", "originConfidence": "high", "note": "Remplace Patricia Tomaino Ndam Njoya (UDC, Noun Centre)."},
- "essama-nkoudou-christophe": {"origin": "Centre", "originConfidence": "manual", "note": "Circonscription absente de la fiche officielle."},
+ "essama-nkoudou-christophe": {"region": "Centre", "circonscription": "Mfoundi (Yaoundé 1er)", "origin": "Centre", "originConfidence": "manual"},
  "nafissatou-alim": {"region": "Nord", "circonscription": "Mayo-Louti Centre", "origin": "Nord", "originConfidence": "manual"},
 
  "moth-samuel-dieudonne": {"origin": "Centre", "originConfidence": "high", "note": "Banen (Mbam-et-Inoubou)."},

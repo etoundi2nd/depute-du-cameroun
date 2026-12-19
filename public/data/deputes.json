@@ -580,11 +580,11 @@
   "name": "ESSAMA NKOUDOU Christophe",
   "party": "RDPC",
   "partyName": "Rassemblement démocratique du peuple camerounais",
-  "region": null,
-  "circonscription": null,
+  "region": "Centre",
+  "circonscription": "Mfoundi (Yaoundé 1er)",
   "origin": "Centre",
   "originConfidence": "manual",
-  "note": "Circonscription absente de la fiche officielle.",
+  "note": null,
   "photo": "photos/essama-nkoudou-christophe.webp"
  },
  {
