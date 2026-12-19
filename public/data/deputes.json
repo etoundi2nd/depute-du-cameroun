@@ -1408,11 +1408,11 @@
   "name": "NAFISSATOU ALIM",
   "party": "RDPC",
   "partyName": "Rassemblement démocratique du peuple camerounais",
-  "region": null,
-  "circonscription": null,
+  "region": "Nord",
+  "circonscription": "Mayo-Louti Centre",
   "origin": "Nord",
   "originConfidence": "manual",
-  "note": "Circonscription absente de la fiche officielle.",
+  "note": null,
   "photo": "photos/nafissatou-alim.webp"
  },
  {
